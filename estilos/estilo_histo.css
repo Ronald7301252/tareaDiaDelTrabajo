@@ -1,0 +1,50 @@
+.contenedor{
+    background-color: blue;
+    display: grid;
+    grid-gap: 5px;
+    height: 605px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "titulo titulo titulo" 
+                         "menu menu menu"
+                         "texto cont1 cont2"
+                         "pie pie pie";
+    grid-template-rows: 1fr 1fr 4fr 1fr;
+
+}
+.titulo{
+    background-color: rgb(86, 161, 204);
+    grid-area: titulo;
+    padding: 10px;
+    text-align: center;
+
+}
+.menu{
+       grid-area: menu;
+    
+}
+.texto{
+    background-color: azure;
+    grid-area: texto;
+}
+.cont1{
+    background-color: azure;
+    grid-area: cont1;
+}
+.cont2{
+    background-color: azure;
+    grid-area: cont2;
+}
+.pie{
+    background-color: rgba(10, 221, 151, 0.918);
+    grid-area: pie;
+}
+
+h1{
+    color: rgb(4, 4, 78);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold
+}
+img{
+    height: 200px;
+    width: 5px;
+}
